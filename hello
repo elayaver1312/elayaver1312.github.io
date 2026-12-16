@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dönem Sonu Projesi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hoş Geldiniz</h1>
+    <p>Bu sayfa GitHub Pages üzerinden yayınlanmaktadır.</p>
+  </header>
+
+  <main>
+    <h2>Proje Görseli</h2>
+    <img src="foto.jpg" alt="Proje görseli">
+  </main>
+</body>
+</html>
